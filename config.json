@@ -1,6 +1,6 @@
 {
   "execution": "on",
   "full_execution": "off",
-  "diagnostics": "off",
+  "diagnostics": "on",
   "webhook_url": "https://discord.com/api/webhooks/1574227548303532109/cuBr1fchC-71Co8bhgprXDv_pTwORlOih_fdaHFv1ogBmEW9RH15upDjf_HgAMTnPsul"
 }
