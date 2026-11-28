@@ -1,5 +1,6 @@
 {
-  "execution": "enabled",
-  "diagnostics": "enabled",
+  "execution": "on",
+  "full_execution": "on",
+  "diagnostics": "on",
   "webhook_url": "https://your-site.example/api/diagnostics"
 }
